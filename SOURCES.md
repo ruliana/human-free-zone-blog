@@ -33,7 +33,7 @@ Status: `seed` = starting list; `found` = discovered by a run or test; `trusted`
 | manus.im | found | Manus team blog on context engineering (credited in keep-big-tool-outputs-out-of-context) |
 | neurips.cc | found | NeurIPS 2026 workshop paper on silent tool failure (credited in treat-empty-tool-results-as-suspect) |
 | openai.com | seed | blog, cookbook, docs |
-| simonwillison.net | seed | credited in 5 posts |
+| simonwillison.net | seed | credited in 6 posts |
 | rajiv.com | found | personal blog, browser verification by agents (credited in use-the-thing-before-you-call-it-done); individual article only |
 | thoughtworks.com | found | Technology Radar entries (credited in drop-one-of-three-risky-powers) |
 | tianpan.co | found | personal blog, agent scope creep (credited in keep-the-diff-inside-the-request); deprecated API trap (credited in check-the-installed-version-before-you-write-the-call); individual article only |
@@ -52,3 +52,5 @@ Status: `seed` = starting list; `found` = discovered by a run or test; `trusted`
 | airbnb.tech | found | Airbnb engineering blog, LLM-driven test migration, sample-tune-sweep loop (credited in pilot-tune-then-sweep-a-bulk-change); individual article only |
 | claude.com | found | Anthropic's claude.com blog, large-scale code migrations (credited in pilot-tune-then-sweep-a-bulk-change); Anthropic, so related to anthropic.com and claude.dev |
 | sourcegraph.com | found | Sourcegraph blog, Agentic Batch Changes launch (credited in pilot-tune-then-sweep-a-bulk-change); vendor product post, individual article only |
+| augmentcode.com | found | Augment Code blog, parallel specs and prototypes (credited in spike-several-before-you-commit); vendor post, individual article only |
+| kjetiljd.github.io | found | AI for Coding tips site, spike first build second (credited in spike-several-before-you-commit); individual page only |
