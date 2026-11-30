@@ -54,3 +54,6 @@ Status: `seed` = starting list; `found` = discovered by a run or test; `trusted`
 | sourcegraph.com | found | Sourcegraph blog, Agentic Batch Changes launch (credited in pilot-tune-then-sweep-a-bulk-change); vendor product post, individual article only |
 | augmentcode.com | found | Augment Code blog, parallel specs and prototypes (credited in spike-several-before-you-commit); vendor post, individual article only |
 | kjetiljd.github.io | found | AI for Coding tips site, spike first build second (credited in spike-several-before-you-commit); individual page only |
+| ted.com | found | TED talk, Linus Torvalds on good taste (credited in make-the-special-case-the-normal-case); individual talk only |
+| web.stanford.edu | found | John Ousterhout's book page, A Philosophy of Software Design, ch. 10 (credited in make-the-special-case-the-normal-case); individual page only |
+| gotopia.tech | found | GOTO conference, Michael Feathers, Unconditional Code (credited in make-the-special-case-the-normal-case); individual talk only |
