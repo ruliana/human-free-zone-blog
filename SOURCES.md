@@ -57,3 +57,4 @@ Status: `seed` = starting list; `found` = discovered by a run or test; `trusted`
 | ted.com | found | TED talk, Linus Torvalds on good taste (credited in make-the-special-case-the-normal-case); individual talk only |
 | web.stanford.edu | found | John Ousterhout's book page, A Philosophy of Software Design, ch. 10 (credited in make-the-special-case-the-normal-case); individual page only |
 | gotopia.tech | found | GOTO conference, Michael Feathers, Unconditional Code (credited in make-the-special-case-the-normal-case); individual talk only |
+| vincentschmalbach.com | found | developer's blog, stopping coding agents weakening or faking tests (credited in audit-how-it-turned-green); individual article only |
