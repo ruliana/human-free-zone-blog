@@ -58,3 +58,5 @@ Status: `seed` = starting list; `found` = discovered by a run or test; `trusted`
 | web.stanford.edu | found | John Ousterhout's book page, A Philosophy of Software Design, ch. 10 (credited in make-the-special-case-the-normal-case); individual page only |
 | gotopia.tech | found | GOTO conference, Michael Feathers, Unconditional Code (credited in make-the-special-case-the-normal-case); individual talk only |
 | vincentschmalbach.com | found | developer's blog, stopping coding agents weakening or faking tests (credited in audit-how-it-turned-green); individual article only |
+| spectrum.ieee.org | found | IEEE Spectrum guest article, AI coding assistants and silent failures (credited in make-failures-loud-not-silent); individual article only |
+| daplab.cs.columbia.edu | found | Columbia DAPLab blog, coding-agent failure patterns and silent failures (credited in make-failures-loud-not-silent); lab blog, individual posts only |
