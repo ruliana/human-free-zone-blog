@@ -42,7 +42,7 @@ Status: `seed` = starting list; `found` = discovered by a run or test; `trusted`
 | strongdm.ai | found | gene transfusion technique page |
 | x.com | found | posts by individuals (e.g. Matt Pocock); the domain alone does not vouch for a source |
 | xyproblem.info | found | the XY problem |
-| developers.openai.com | found | OpenAI cookbook, iterative repair loops (credited in write-the-stop-rule-before-you-loop); openai.com stays the seed domain |
+| developers.openai.com | found | OpenAI cookbook, iterative repair loops (credited in write-the-stop-rule-before-you-loop and keep-your-plan-live-while-you-work); openai.com stays the seed domain |
 | mindstudio.ai | found | verifiable stop conditions for agent loops (credited in write-the-stop-rule-before-you-loop); individual article only |
 | openclawdc.com | found | agent loop stop conditions (credited in write-the-stop-rule-before-you-loop); individual article only |
 | mlflow.org | found | MLflow articles, LLM judge calibration (credited in test-your-grader-before-you-trust-its-verdict); individual article only |
@@ -60,3 +60,4 @@ Status: `seed` = starting list; `found` = discovered by a run or test; `trusted`
 | vincentschmalbach.com | found | developer's blog, stopping coding agents weakening or faking tests (credited in audit-how-it-turned-green); individual article only |
 | spectrum.ieee.org | found | IEEE Spectrum guest article, AI coding assistants and silent failures (credited in make-failures-loud-not-silent); individual article only |
 | daplab.cs.columbia.edu | found | Columbia DAPLab blog, coding-agent failure patterns and silent failures (credited in make-failures-loud-not-silent); lab blog, individual posts only |
+| docs.plannotator.ai | found | Plannotator docs, planning with coding agents, deviation log (credited in keep-your-plan-live-while-you-work); vendor docs, individual page only |
