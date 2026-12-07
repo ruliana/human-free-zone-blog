@@ -61,3 +61,5 @@ Status: `seed` = starting list; `found` = discovered by a run or test; `trusted`
 | spectrum.ieee.org | found | IEEE Spectrum guest article, AI coding assistants and silent failures (credited in make-failures-loud-not-silent); individual article only |
 | daplab.cs.columbia.edu | found | Columbia DAPLab blog, coding-agent failure patterns and silent failures (credited in make-failures-loud-not-silent); lab blog, individual posts only |
 | docs.plannotator.ai | found | Plannotator docs, planning with coding agents, deviation log (credited in keep-your-plan-live-while-you-work); vendor docs, individual page only |
+| hbr.org | found | Harvard Business Review, Gary Klein, Performing a Project Premortem (credited in assume-it-failed-and-write-how); individual article only |
+| dev.to | found | DEV Community, pablonax on premortems with Claude and Codex (credited in assume-it-failed-and-write-how); individual article only, the domain does not vouch for a source |
