@@ -63,3 +63,6 @@ Status: `seed` = starting list; `found` = discovered by a run or test; `trusted`
 | docs.plannotator.ai | found | Plannotator docs, planning with coding agents, deviation log (credited in keep-your-plan-live-while-you-work); vendor docs, individual page only |
 | hbr.org | found | Harvard Business Review, Gary Klein, Performing a Project Premortem (credited in assume-it-failed-and-write-how); individual article only |
 | dev.to | found | DEV Community, pablonax on premortems with Claude and Codex (credited in assume-it-failed-and-write-how); individual article only, the domain does not vouch for a source |
+| git-scm.com | found | git documentation, git bisect (credited in bisect-a-regression-instead-of-guessing) |
+| negiadventures.github.io | found | personal blog, git bisect workflows for coding agents (credited in bisect-a-regression-instead-of-guessing); individual article only |
+| train.rse.ox.ac.uk | found | Oxford RSE training material, bisect lesson (credited in bisect-a-regression-instead-of-guessing); individual page only |
