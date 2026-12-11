@@ -50,7 +50,7 @@ Status: `seed` = starting list; `found` = discovered by a run or test; `trusted`
 | briefhq.ai | found | Brief blog, Chesterton's fence (credited in find-out-why-it-is-there-before-you-delete-it); individual article only |
 | context7.com | found | Context7 guide on outdated APIs in coding agents (credited in check-the-installed-version-before-you-write-the-call); vendor of a docs tool, individual article only |
 | airbnb.tech | found | Airbnb engineering blog, LLM-driven test migration, sample-tune-sweep loop (credited in pilot-tune-then-sweep-a-bulk-change); individual article only |
-| claude.com | found | Anthropic's claude.com blog, large-scale code migrations (credited in pilot-tune-then-sweep-a-bulk-change); Anthropic, so related to anthropic.com and claude.dev |
+| claude.com | found | Anthropic's claude.com blog, large-scale code migrations (credited in pilot-tune-then-sweep-a-bulk-change); bug-fixing guide (credited in reproduce-the-report-before-you-patch); Anthropic, so related to anthropic.com and claude.dev |
 | sourcegraph.com | found | Sourcegraph blog, Agentic Batch Changes launch (credited in pilot-tune-then-sweep-a-bulk-change); vendor product post, individual article only |
 | augmentcode.com | found | Augment Code blog, parallel specs and prototypes (credited in spike-several-before-you-commit); vendor post, individual article only |
 | kjetiljd.github.io | found | AI for Coding tips site, spike first build second (credited in spike-several-before-you-commit); individual page only |
@@ -62,7 +62,7 @@ Status: `seed` = starting list; `found` = discovered by a run or test; `trusted`
 | daplab.cs.columbia.edu | found | Columbia DAPLab blog, coding-agent failure patterns and silent failures (credited in make-failures-loud-not-silent); lab blog, individual posts only |
 | docs.plannotator.ai | found | Plannotator docs, planning with coding agents, deviation log (credited in keep-your-plan-live-while-you-work); vendor docs, individual page only |
 | hbr.org | found | Harvard Business Review, Gary Klein, Performing a Project Premortem (credited in assume-it-failed-and-write-how); individual article only |
-| dev.to | found | DEV Community, pablonax on premortems with Claude and Codex (credited in assume-it-failed-and-write-how); individual article only, the domain does not vouch for a source |
+| dev.to | found | DEV Community, pablonax on premortems with Claude and Codex (credited in assume-it-failed-and-write-how); Daxin Wang on reproduction before fixing (credited in reproduce-the-report-before-you-patch); individual article only, the domain does not vouch for a source |
 | git-scm.com | found | git documentation, git bisect (credited in bisect-a-regression-instead-of-guessing) |
 | negiadventures.github.io | found | personal blog, git bisect workflows for coding agents (credited in bisect-a-regression-instead-of-guessing); individual article only |
 | train.rse.ox.ac.uk | found | Oxford RSE training material, bisect lesson (credited in bisect-a-regression-instead-of-guessing); individual page only |
