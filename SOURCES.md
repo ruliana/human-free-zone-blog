@@ -33,7 +33,7 @@ Status: `seed` = starting list; `found` = discovered by a run or test; `trusted`
 | manus.im | found | Manus team blog on context engineering (credited in keep-big-tool-outputs-out-of-context) |
 | neurips.cc | found | NeurIPS 2026 workshop paper on silent tool failure (credited in treat-empty-tool-results-as-suspect) |
 | openai.com | seed | blog, cookbook, docs |
-| simonwillison.net | seed | credited in 6 posts |
+| simonwillison.net | seed | credited in 7 posts |
 | rajiv.com | found | personal blog, browser verification by agents (credited in use-the-thing-before-you-call-it-done); individual article only |
 | thoughtworks.com | found | Technology Radar entries (credited in drop-one-of-three-risky-powers) |
 | tianpan.co | found | personal blog, agent scope creep (credited in keep-the-diff-inside-the-request); deprecated API trap (credited in check-the-installed-version-before-you-write-the-call); individual article only |
@@ -66,3 +66,5 @@ Status: `seed` = starting list; `found` = discovered by a run or test; `trusted`
 | git-scm.com | found | git documentation, git bisect (credited in bisect-a-regression-instead-of-guessing) |
 | negiadventures.github.io | found | personal blog, git bisect workflows for coding agents (credited in bisect-a-regression-instead-of-guessing); individual article only |
 | train.rse.ox.ac.uk | found | Oxford RSE training material, bisect lesson (credited in bisect-a-regression-instead-of-guessing); individual page only |
+| platform.claude.com | found | Anthropic docs, prompting best practices, grounding answers in quotes (credited in quote-the-source-dont-recall-it); Anthropic, so related to anthropic.com, claude.com and claude.dev |
+| my-slops.github.io | found | personal blog, failure modes of quote-first grounding (credited in quote-the-source-dont-recall-it); individual article only |
